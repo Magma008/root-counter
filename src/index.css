@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark * ));
+
+.main-container {
+    max-width: 1600px;
+    margin-inline: auto;
+    padding: 0px 20px;
+}
